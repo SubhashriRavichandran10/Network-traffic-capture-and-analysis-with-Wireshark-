@@ -36,6 +36,11 @@ Wireshark Packet Capture and Filter Usage
 
 ## OUTPUT:
 Captured Packets with Protocol Analysis and Detailed Packet Info
+<img width="1078" height="676" alt="image" src="https://github.com/user-attachments/assets/3f47ca0a-1655-4ae6-b5bc-d51a6f3a1cdc" />
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/a9829d5d-75b6-4b44-acd1-05fdfb484a6a" />
+<img width="1600" height="779" alt="image" src="https://github.com/user-attachments/assets/328b3a06-898a-4d9d-907a-7258bcfc8742" />
+<img width="1600" height="740" alt="image" src="https://github.com/user-attachments/assets/a5fb8cba-0c6a-4f97-8d67-362c38e9cff1" />
+
 
 ## RESULT:
 Network traffic was successfully captured and analyzed using Wireshark.
